@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر شحن UC - العراق</title>
+  <style>
+    :root {
+      --bg: #0c0f16;
+      --card: #151a26;
+      --border: #263044;
+      --text: #f3f6fc;
+      --muted: #9aa7bd;
+      --accent: #f5b700;
+      --tg: #229ed9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 14px 48px;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; }
+    .hero {
+      background: linear-gradient(135deg, #182032, #101520);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 18px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 1.45rem; color: var(--accent); margin-bottom: 8px; }
+    .hero p { color: var(--muted); font-size: 0.96rem; max-width: 680px; margin: 0 auto; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (min-width: 680px) {
+      .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      text-align: center;
+    }
+    .uc-title { font-size: 1rem; font-weight: 700; color: var(--text); }
+    .meta { font-size: 0.78rem; color: var(--muted); }
+    .price { font-size: 1.05rem; font-weight: 800; color: var(--accent); }
+    .old-price { font-size: 0.78rem; color: var(--muted); text-decoration: line-through; }
+    .ltr-num { unicode-bidi: isolate; direction: ltr; display: inline-block; }
+    .btn-tg {
+      display: block;
+      text-decoration: none;
+      background: var(--tg);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 9px 10px;
+      border-radius: 10px;
+    }
+    .payments {
+      margin-top: 22px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      text-align: center;
+    }
+    .payments h2 { font-size: 1.1rem; margin-bottom: 12px; }
+    .badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px; }
+    .badge {
+      background: #1f2738;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+    }
+    .cta-main {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #111;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <h1>شحن شدات ببجي UC — العراق</h1>
+      <p>أهلاً بك! اختر باقتك المناسبة وأرسل طلبك مباشرة عبر تيليجرام مع تأكيد فوري عبر AsiaHawala وZainCash وSuperQi.</p>
+    </header>
+
+    <section class="grid" aria-label="باقات الشحن">
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">24</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">600</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=24%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">30</span> UC</bdi></h2>
+        <div class="meta">خصم -6.66%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">700</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">750</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=30%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">48</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">1,200</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=48%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">60</span> UC</bdi></h2>
+        <div class="meta">خصم -6.66%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">1,400</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">1,500</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=60%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">96</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">2,400</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=96%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">144</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">3,600</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=144%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">248</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">6,200</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=248%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">25 + 300</span> UC</bdi></h2>
+        <div class="meta">بونص 8%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">7,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">7,500</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=25%2B300%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">500</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">12,500</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=500%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">60 + 600</span> UC</bdi></h2>
+        <div class="meta">بونص 10%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">14,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">15,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=60%2B600%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">852</span> UC</bdi></h2>
+        <div class="meta">بدون بونص</div>
+        <div class="price"><bdi><span class="ltr-num">21,300</span> د.ع</bdi></div>
+        <a class="btn-tg" href="https://t.me/raet007?text=852%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">300 + 1,500</span> UC</bdi></h2>
+        <div class="meta">بونص 20%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">35,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">37,500</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=300%2B1500%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">850 + 3,000</span> UC</bdi></h2>
+        <div class="meta">بونص 28%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">70,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">75,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=850%2B3000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">2,100 + 6,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">140,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">150,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=2100%2B6000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">4,200 + 12,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">280,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">300,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=4200%2B12000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">6,300 + 18,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">420,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">450,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=6300%2B18000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">8,400 + 24,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">560,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">600,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=8400%2B24000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">10,500 + 30,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">700,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">750,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=10500%2B30000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">12,600 + 36,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">840,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">900,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=12600%2B36000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+
+      <article class="card">
+        <h2 class="uc-title"><bdi><span class="ltr-num">21,000 + 60,000</span> UC</bdi></h2>
+        <div class="meta">بونص 35%</div>
+        <div>
+          <div class="price"><bdi><span class="ltr-num">1,400,000</span> د.ع</bdi></div>
+          <div class="old-price"><bdi><span class="ltr-num">1,500,000</span> د.ع</bdi></div>
+        </div>
+        <a class="btn-tg" href="https://t.me/raet007?text=21000%2B60000%20UC" target="_blank" rel="noopener">اطلب عبر تيليجرام</a>
+      </article>
+    </section>
+
+    <section class="payments" aria-label="طرق الدفع">
+      <h2>طرق الدفع المتاحة</h2>
+      <div class="badges">
+        <span class="badge">AsiaHawala</span>
+        <span class="badge">ZainCash</span>
+        <span class="badge">SuperQi</span>
+      </div>
+      <a class="cta-main" href="https://t.me/raet007" target="_blank" rel="noopener">تواصل مباشر: @raet007</a>
+    </section>
+  </div>
+</body>
+</html>
